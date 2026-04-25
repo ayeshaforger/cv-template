@@ -1,0 +1,351 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── COLOR VARIABLES — edit --accent to change the theme color ── */
+:root {
+  --ink: #1a1a2e;
+  --soft: #4a4a6a;
+  --accent: #c8442a;
+  --accent-light: #f5e8e5;
+  --rule: #d4cfc9;
+  --bg: #faf9f7;
+  --white: #ffffff;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 13.5px;
+  line-height: 1.6;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.page {
+  max-width: 820px;
+  margin: 40px auto;
+  background: var(--white);
+  box-shadow: 0 4px 40px rgba(0, 0, 0, 0.08);
+  padding: 0;
+  border-top: 5px solid var(--accent);
+}
+
+/* ── HEADER ── */
+.header {
+  padding: 44px 52px 36px;
+  border-bottom: 1px solid var(--rule);
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 24px;
+  align-items: end;
+}
+
+.name {
+  font-family: "Playfair Display", serif;
+  font-size: 38px;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: -0.5px;
+  line-height: 1.1;
+}
+
+.title {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-top: 8px;
+}
+
+.contact-block {
+  text-align: right;
+  font-size: 12.5px;
+  color: var(--soft);
+  line-height: 1.9;
+}
+
+.contact-block a {
+  color: var(--soft);
+  text-decoration: none;
+}
+
+.contact-block a:hover {
+  color: var(--accent);
+}
+
+/* ── BODY LAYOUT ── */
+.body {
+  display: grid;
+  grid-template-columns: 1fr 230px;
+}
+
+.main {
+  padding: 40px 48px 48px 52px;
+  border-right: 1px solid var(--rule);
+}
+
+.sidebar {
+  padding: 40px 28px 48px;
+  background: #faf9f7;
+}
+
+/* ── SECTIONS ── */
+.section {
+  margin-bottom: 36px;
+}
+
+.section-title {
+  font-family: "Playfair Display", serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: 0.3px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--accent);
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.section-title::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  background: var(--accent);
+  border-radius: 50%;
+}
+
+/* ── PROFILE SUMMARY ── */
+.profile-text {
+  color: var(--soft);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* ── EXPERIENCE ── */
+.job {
+  margin-bottom: 26px;
+  padding-bottom: 26px;
+  border-bottom: 1px solid #ece9e4;
+}
+
+.job:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.job-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2px;
+  gap: 12px;
+}
+
+.job-title {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--ink);
+}
+
+.job-date {
+  font-size: 11.5px;
+  color: var(--soft);
+  white-space: nowrap;
+  margin-top: 2px;
+  font-weight: 500;
+}
+
+/* Use .job-date--small for project GitHub links */
+.job-date--small {
+  font-size: 11px;
+}
+
+.job-company {
+  font-size: 12.5px;
+  color: var(--accent);
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.job ul {
+  padding-left: 16px;
+  list-style: none;
+}
+
+.job ul li {
+  position: relative;
+  padding-left: 14px;
+  margin-bottom: 5px;
+  color: var(--soft);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.job ul li::before {
+  content: "→";
+  position: absolute;
+  left: -2px;
+  color: var(--accent);
+  font-size: 11px;
+  top: 1px;
+}
+
+/* ── METRICS ── */
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 14px;
+  margin-bottom: 4px;
+}
+
+.metric-card {
+  background: var(--accent-light);
+  border-left: 3px solid var(--accent);
+  padding: 10px 12px;
+  border-radius: 0 4px 4px 0;
+}
+
+.metric-value {
+  font-family: "Playfair Display", serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+}
+
+.metric-label {
+  font-size: 10.5px;
+  color: var(--soft);
+  margin-top: 3px;
+  line-height: 1.3;
+}
+
+/* ── PROJECTS INTRO NOTE ── */
+.projects-note {
+  color: var(--soft);
+  font-size: 12px;
+  margin-bottom: 14px;
+  font-style: italic;
+}
+
+/* ── SIDEBAR ── */
+.sidebar .section-title {
+  font-size: 13px;
+}
+
+.skill-group {
+  margin-bottom: 18px;
+}
+
+.skill-group-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--soft);
+  margin-bottom: 8px;
+}
+
+.skill-tag {
+  display: inline-block;
+  background: var(--accent-light);
+  color: var(--accent);
+  font-size: 11.5px;
+  font-weight: 500;
+  padding: 3px 9px;
+  border-radius: 3px;
+  margin: 3px 3px 3px 0;
+}
+
+.skill-tag.secondary {
+  background: #f0eeec;
+  color: var(--soft);
+}
+
+.cert-item {
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.cert-item:last-child {
+  border-bottom: none;
+}
+
+.cert-name {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink);
+  line-height: 1.4;
+}
+
+.cert-issuer {
+  font-size: 11px;
+  color: var(--soft);
+  margin-top: 2px;
+}
+
+.edu-degree {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.35;
+}
+
+.edu-school {
+  font-size: 12px;
+  color: var(--accent);
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+.edu-detail {
+  font-size: 11.5px;
+  color: var(--soft);
+  margin-top: 2px;
+}
+
+.edu-detail--spaced {
+  margin-top: 4px;
+}
+
+.note-box {
+  background: var(--accent-light);
+  border-left: 3px solid var(--accent);
+  padding: 12px 14px;
+  border-radius: 0 4px 4px 0;
+  margin-top: 16px;
+}
+
+.note-box p {
+  font-size: 11.5px;
+  color: var(--soft);
+  line-height: 1.55;
+}
+
+.note-box strong {
+  color: var(--accent);
+}
+
+@media print {
+  body {
+    background: white;
+  }
+
+  .page {
+    margin: 0;
+    box-shadow: none;
+  }
+}

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name — CV</title>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="page">
+
+    <!-- ── HEADER ─────────────────────────────────────────── -->
+    <div class="header">
+      <div>
+        <div class="name">Your Name</div>
+        <div class="title">Your Primary Role &nbsp;·&nbsp; Your Secondary Role</div>
+      </div>
+      <div class="contact-block">
+        +00 000 000 0000<br>
+        <a href="mailto:your@email.com">your@email.com</a><br>
+        <a href="https://linkedin.com/in/yourprofile" target="_blank">linkedin.com/in/yourprofile</a><br>
+        <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a><br>
+        City, Country
+      </div>
+    </div>
+
+    <!-- ── TWO-COLUMN BODY ────────────── -->
+    <div class="body">
+
+      <!-- MAIN COLUMN -->
+      <div class="main">
+
+        <!-- PROFILE SUMMARY -->
+        <div class="section">
+          <div class="section-title">Profile</div>
+          <p class="profile-text">
+            Write 2–3 sentences here. Who are you professionally? What are you currently doing or learning?
+            What kind of role are you looking for?
+          </p>
+        </div>
+
+        <!-- EXPERIENCE -->
+        <div class="section">
+          <div class="section-title">Experience</div>
+
+          <!-- Job — duplicate this block for each role -->
+          <div class="job">
+            <div class="job-header">
+              <div class="job-title">Job Title</div>
+              <div class="job-date">Month Year – Month Year</div>
+            </div>
+            <div class="job-company">Company Name · City, Country</div>
+            <ul>
+              <li>Describe what you did. Start with an action verb.</li>
+              <li>Add a second responsibility or achievement.</li>
+              <li>If you have measurable results, add them here.</li>
+            </ul>
+
+            <!-- OPTIONAL: Remove the .metrics block if you have no numbers to show -->
+            <div class="metrics">
+              <div class="metric-card">
+                <div class="metric-value">Result 1</div>
+                <div class="metric-label">Short label describing this</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-value">Result 2</div>
+                <div class="metric-label">Short label describing this</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-value">Result 3</div>
+                <div class="metric-label">Short label describing this</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Add more .job blocks as needed -->
+
+        </div>
+
+        <!-- PROJECTS — rename or remove this section if not needed -->
+        <div class="section">
+          <div class="section-title">Projects</div>
+          <p class="projects-note">
+            Brief optional note about your projects — e.g. "Personal projects built while learning X."
+          </p>
+
+          <!-- Project — duplicate this block for each project -->
+          <div class="job">
+            <div class="job-header">
+              <div class="job-title">Project Name</div>
+              <div class="job-date job-date--small">github.com/yourusername/project-name</div>
+            </div>
+            <div class="job-company">Personal Project · Technologies Used</div>
+            <ul>
+              <li>What does this project do? What problem does it solve?</li>
+              <li>What did you learn or apply while building it?</li>
+            </ul>
+          </div>
+
+          <!-- Add more project blocks as needed -->
+
+        </div>
+
+      </div>
+
+      <!-- SIDEBAR -->
+      <div class="sidebar">
+
+        <!-- EDUCATION -->
+        <div class="section">
+          <div class="section-title">Education</div>
+          <div class="edu-degree">Your Degree</div>
+          <div class="edu-school">University Name</div>
+          <div class="edu-detail">City · Start Year – End Year</div>
+          <div class="edu-detail edu-detail--spaced">Additional detail (e.g. current semester)</div>
+        </div>
+
+        <!-- SKILLS — add or rename skill groups as needed -->
+        <div class="section">
+          <div class="section-title">Skills</div>
+
+          <div class="skill-group">
+            <div class="skill-group-label">Skill Category</div>
+            <!-- Primary skills use .skill-tag -->
+            <span class="skill-tag">Skill One</span>
+            <span class="skill-tag">Skill Two</span>
+            <span class="skill-tag">Skill Three</span>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-label">Currently Learning</div>
+            <!-- Secondary / in-progress skills use .skill-tag.secondary -->
+            <span class="skill-tag secondary">Skill A</span>
+            <span class="skill-tag secondary">Skill B</span>
+          </div>
+
+        </div>
+
+        <!-- CERTIFICATIONS — remove this section if not applicable -->
+        <div class="section">
+          <div class="section-title">Certifications</div>
+
+          <!-- Duplicate .cert-item for each certificate -->
+          <div class="cert-item">
+            <div class="cert-name">Certificate Name</div>
+            <div class="cert-issuer">Issuing Platform</div>
+          </div>
+
+          <div class="cert-item">
+            <div class="cert-name">Certificate Name</div>
+            <div class="cert-issuer">Issuing Platform</div>
+          </div>
+
+        </div>
+
+        <!-- OPTIONAL NOTE BOX — remove if not needed -->
+        <div class="note-box">
+          <p>
+            <strong>Optional note:</strong><br>
+            Use this space for anything extra — availability, openness to relocation,
+            a short personal note, or anything you want a hiring manager to know.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
